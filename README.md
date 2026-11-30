@@ -2,6 +2,8 @@
 
 Moderní Android přehrávač pro IPTV playlisty (M3U / M3U8) a živé webkamery s důrazem na přehlednost, rychlost a plynulé přepínání streamů.
 
+<a href="https://appsenjoy.com/f/qR8hQMzXrb/tivento-1-0">tivento.apk</a>
+
 ## Hlavní funkce
 
 - **Správa playlistů:** Přidávání playlistů přes vzdálenou URL (např. z GitHubu) nebo z lokálního `.m3u` / `.m3u8` souboru.
